@@ -9,3 +9,7 @@
 - **Finding:** Sandwiches has the most left over foods with the total of 48, and Fridays have more leftover foods with total of 128 compared during mondays with 42 total left overs.
 - **Limits:** Limits of this is that it only has 2 days of data out of a whole week of operation, and also it only holds 1 week of record.
 - **AI use:** I used google gemini to properly analyze the procedure on submitting only.
+## LAB 3: Python Data Drills
+Notebook: Lab3_Laxa.ipynb. I practiced Python basics like variables, loops, 
+lists and dictionaries, and reading and writing files, and debugged code with an AI assistant and verified the fixes.
+
